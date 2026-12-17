@@ -1,0 +1,20 @@
+{
+  "name": "marketanalytics",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "npm --prefix server start",
+    "dev": "concurrently --kill-others --names server,client \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "dev:all": "npm run dev",
+    "build": "npm --prefix client run build",
+    "client:build": "npm run build",
+    "test": "npm --prefix server test",
+    "test:integration": "npm --prefix server run test:integration"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
